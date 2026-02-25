@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pagina 3 | Empresa y Operacion</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Manrope:wght@400;600;700&display=swap');
+    :root {
+      --bg-1: #0e1813;
+      --bg-2: #1a2a22;
+      --panel: #f7fcf7;
+      --line: #d2e4d4;
+      --ink: #133225;
+      --muted: #355444;
+      --accent: #2f7c4a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: 'Manrope', sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(760px 280px at 100% 0%, rgba(134, 179, 107, 0.24), transparent 70%),
+        linear-gradient(160deg, var(--bg-1), var(--bg-2));
+      padding: 22px;
+    }
+    .frame {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 16px 36px rgba(9, 27, 18, 0.3);
+    }
+    .hero {
+      padding: 24px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(130deg, #fbfffb, #eef8ef);
+      animation: reveal 0.7s ease both;
+    }
+    h1 {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(1.9rem, 4.5vw, 3rem);
+      margin-bottom: 8px;
+    }
+    .hero p { line-height: 1.75; color: var(--muted); }
+    .content {
+      padding: 22px;
+      display: grid;
+      gap: 14px;
+      animation: reveal 0.95s ease both;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px;
+      min-height: 220px;
+    }
+    h2 {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(1.2rem, 2.6vw, 1.7rem);
+      margin-bottom: 8px;
+      color: #15402e;
+    }
+    p { line-height: 1.75; color: #2f4f3c; margin-bottom: 9px; }
+    .actions { padding: 0 22px 22px; }
+    .back {
+      text-decoration: none;
+      display: inline-block;
+      color: #fff;
+      font-weight: 700;
+      background: linear-gradient(100deg, #2f7c4a, #3e915d);
+      border-radius: 999px;
+      padding: 10px 16px;
+    }
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (max-width: 760px) {
+      body { padding: 12px; }
+      .hero, .content, .actions { padding-left: 14px; padding-right: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="frame">
+    <header class="hero">
+      <h1>Estructura empresarial, viabilidad y operacion</h1>
+      <p>LARVELLUS se plantea como un sistema tecnico de bioconversion con base metodologica replicable, enfoque de sostenibilidad y capacidad de adaptacion para entornos educativos y comunitarios.</p>
+    </header>
+
+    <section class="content">
+      <article class="card">
+        <h2>Proposito, mision y vision del proyecto</h2>
+        <p>El proposito es desarrollar e implementar un prototipo funcional orientado al aprovechamiento eficiente de residuos organicos para mitigar impacto ambiental y generar productos de valor agregado.</p>
+        <p>La mision es operar una solucion tecnicamente estructurada que transforme desechos en recursos utiles mediante bioconversion controlada, reduciendo riesgos ambientales de la descomposicion inadecuada.</p>
+        <p>La vision es consolidar un modelo de bioconversion accesible, replicable y escalable que integre residuos organicos a cadenas de produccion y consumo sostenibles en Mexico.</p>
+      </article>
+
+      <article class="card">
+        <h2>Valores, objetivos e impacto social</h2>
+        <p>Valores operativos: responsabilidad ambiental, innovacion sostenible, compromiso social, trabajo colaborativo, eficiencia y mejora continua.</p>
+        <p>Objetivos especificos: procesar residuos de manera controlada, reducir emisiones potenciales, optimizar obtencion de biomasa, producir fertilizante natural y evaluar viabilidad tecnica y operativa con indicadores de rendimiento y replicabilidad.</p>
+        <p>Impacto social: alineacion con produccion y consumo responsable y accion climatica mediante gestion en origen de residuos organicos y fortalecimiento de cultura ambiental aplicada.</p>
+      </article>
+
+      <article class="card">
+        <h2>Viabilidad tecnica y financiera</h2>
+        <p>La viabilidad tecnica se sustenta en un proceso biologico conocido, componentes sencillos y variables de operacion controlables: ventilacion, humedad, temperatura y suministro de residuos.</p>
+        <p>La viabilidad financiera parte de materiales accesibles y de bajo costo, con posibilidad de reutilizacion. El sistema no requiere alto consumo energetico en configuracion basica y permite crecimiento modular por etapas.</p>
+        <p>Costeo base del primer prototipo: precio de venta publico de 323.00, costo fijo estimado de 189.00 y margen de contribucion reportado de 41.48 por ciento.</p>
+      </article>
+
+      <article class="card">
+        <h2>Instalacion, operacion, mantenimiento y seguridad</h2>
+        <p>Instalacion: area techada, superficie firme, ventilacion natural y acceso controlado. Se verifica nivelacion, sellado estructural y ausencia de filtraciones antes de iniciar operacion.</p>
+        <p>Operacion: ingreso exclusivo de residuos organicos vegetales, distribucion uniforme, control de carga, seguimiento de humedad y revision periodica de condiciones internas cada 3 a 5 dias.</p>
+        <p>Mantenimiento: preventivo y correctivo para estructura, ventilacion, sellado y control de humedad. Seguridad e higiene: uso de guantes, cubrebocas, lavado de manos, limpieza de area y control de acceso.</p>
+        <p>Impacto ambiental del sistema: reduccion de acumulacion de residuos organicos, disminucion de emisiones potenciales, generacion de fertilizante natural y fortalecimiento de practicas de economia circular.</p>
+      </article>
+    </section>
+
+    <div class="actions">
+      <a class="back" href="index.html">Volver al inicio</a>
+    </div>
+  </main>
+</body>
+</html>

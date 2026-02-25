@@ -1,0 +1,130 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pagina 2 | Criadero y Proceso</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Manrope:wght@400;600;700&display=swap');
+    :root {
+      --bg-1: #101b15;
+      --bg-2: #1b2d24;
+      --panel: #f7fcf7;
+      --line: #d2e4d4;
+      --ink: #133225;
+      --muted: #355444;
+      --accent: #2f7c4a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: 'Manrope', sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(760px 280px at 100% 0%, rgba(134, 179, 107, 0.24), transparent 70%),
+        linear-gradient(160deg, var(--bg-1), var(--bg-2));
+      padding: 22px;
+    }
+    .frame {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 16px 36px rgba(9, 27, 18, 0.3);
+    }
+    .hero {
+      padding: 24px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(130deg, #fbfffb, #eef8ef);
+      animation: reveal 0.7s ease both;
+    }
+    h1 {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(1.9rem, 4.5vw, 3rem);
+      margin-bottom: 8px;
+    }
+    .hero p { line-height: 1.75; color: var(--muted); }
+    .content {
+      padding: 22px;
+      display: grid;
+      gap: 14px;
+      animation: reveal 0.95s ease both;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px;
+      min-height: 220px;
+    }
+    h2 {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(1.2rem, 2.6vw, 1.7rem);
+      margin-bottom: 8px;
+      color: #15402e;
+    }
+    p { line-height: 1.75; color: #2f4f3c; margin-bottom: 9px; }
+    .actions { padding: 0 22px 22px; }
+    .back {
+      text-decoration: none;
+      display: inline-block;
+      color: #fff;
+      font-weight: 700;
+      background: linear-gradient(100deg, #2f7c4a, #3e915d);
+      border-radius: 999px;
+      padding: 10px 16px;
+    }
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (max-width: 760px) {
+      body { padding: 12px; }
+      .hero, .content, .actions { padding-left: 14px; padding-right: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="frame">
+    <header class="hero">
+      <h1>Criadero LARVELLUS y proceso de bioconversion</h1>
+      <p>El sistema fue concebido como un prototipo modular para transformar residuos organicos de manera controlada, con componentes accesibles y operacion tecnica replicable.</p>
+    </header>
+
+    <section class="content">
+      <article class="card">
+        <h2>Funcionamiento general del prototipo</h2>
+        <p>El prototipo opera con el ciclo biologico de la larva de <em>Hermetia illucens</em>. El contenedor de desechos organicos genera olores que atraen moscas de la misma especie para oviposicion. Al eclosionar, las larvas recien nacidas caen por malla fina y comienzan el consumo del sustrato.</p>
+        <p>Cuando alcanzan etapa de prepupa, por comportamiento natural buscan zonas altas y secas. El sistema aprovecha ese desplazamiento para autorecoleccion mediante conducto hacia compartimento lateral.</p>
+        <p>El drenaje controla exceso de liquidos y reduce olor. El lixiviado se recolecta para posible uso como fertilizante natural.</p>
+      </article>
+
+      <article class="card">
+        <h2>Especificaciones tecnicas del modulo</h2>
+        <p>Dimensiones por contenedor: 23 cm de alto, 32 cm de ancho y 42 cm de largo. Capacidad de contenedor: 15 litros. Material principal: polipropileno.</p>
+        <p>Manguera de policloruro de vinilo de 36 cm. Envase receptor aproximado de 950 ml. Tablas recicladas para zona de oviposicion: 19 x 2.5 cm y 14 x 2.5 cm.</p>
+      </article>
+
+      <article class="card">
+        <h2>Proceso de elaboracion</h2>
+        <p>Se realizan perforaciones en contenedor de alimentos para drenado y control de humedad. Se abre paso lateral de 1.5 cm para instalar manguera y se agrega patron de perforaciones para facilitar ingreso de larvas al sistema de recoleccion.</p>
+        <p>Las tapas de ambos contenedores se modifican para acoplar drenaje y permitir paso del liquido hacia contenedor inferior. Se instala malla fina en zona de entrada larvaria para dejar pasar larvas y bloquear organismos no deseados.</p>
+        <p>Se integra envase de descanso para etapa de pupa y se colocan tablas recicladas sobre la malla para crear area segura de oviposicion, manteniendo un ciclo continuo.</p>
+      </article>
+
+      <article class="card">
+        <h2>Pruebas tempranas y recursos del proyecto</h2>
+        <p>Las primeras pruebas reportaron ingreso de larvas al sistema de recoleccion y reduccion de mal olor por movimiento larvario continuo en el sustrato. Se observo que rampas adheridas a pared mejoran el ascenso de prepupas.</p>
+        <p>Ensayo inicial: 74 larvas, temperatura aproximada de 29 grados y humedad cercana al 62 por ciento. El equipo lo conforman tres alumnos con perfiles de programacion, mecanica y mecatronica, con asesoria tecnica especializada.</p>
+        <p>Los materiales son de bajo costo y gran parte reciclables: manguera comun, malla fina, mosquitero, envase reutilizado, contenedor plastico y tablas de madera.</p>
+      </article>
+    </section>
+
+    <div class="actions">
+      <a class="back" href="index.html">Volver al inicio</a>
+    </div>
+  </main>
+</body>
+</html>

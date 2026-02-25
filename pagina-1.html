@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pagina 1 | Mosca Soldado Negra</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Manrope:wght@400;600;700&display=swap');
+    :root {
+      --bg-1: #0f1914;
+      --bg-2: #1a2c23;
+      --panel: #f7fcf7;
+      --line: #d2e4d4;
+      --ink: #133225;
+      --muted: #355444;
+      --accent: #2f7c4a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: 'Manrope', sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(760px 280px at 100% 0%, rgba(134, 179, 107, 0.24), transparent 70%),
+        linear-gradient(160deg, var(--bg-1), var(--bg-2));
+      padding: 22px;
+    }
+    .frame {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 16px 36px rgba(9, 27, 18, 0.3);
+    }
+    .hero {
+      padding: 24px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(130deg, #fbfffb, #eef8ef);
+      animation: reveal 0.7s ease both;
+    }
+    h1 {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(1.9rem, 4.5vw, 3rem);
+      margin-bottom: 8px;
+    }
+    .hero p { line-height: 1.75; color: var(--muted); }
+    .content {
+      padding: 22px;
+      display: grid;
+      gap: 14px;
+      animation: reveal 0.95s ease both;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px;
+      min-height: 220px;
+    }
+    h2 {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(1.2rem, 2.6vw, 1.7rem);
+      margin-bottom: 8px;
+      color: #15402e;
+    }
+    p { line-height: 1.75; color: #2f4f3c; margin-bottom: 9px; }
+    .actions { padding: 0 22px 22px; }
+    .back {
+      text-decoration: none;
+      display: inline-block;
+      color: #fff;
+      font-weight: 700;
+      background: linear-gradient(100deg, #2f7c4a, #3e915d);
+      border-radius: 999px;
+      padding: 10px 16px;
+    }
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (max-width: 760px) {
+      body { padding: 12px; }
+      .hero, .content, .actions { padding-left: 14px; padding-right: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="frame">
+    <header class="hero">
+      <h1>Mosca Soldado Negra: base biologica del proyecto</h1>
+      <p>La mosca soldado negra <em>Hermetia illucens</em> es el eje biologico de LARVELLUS por su capacidad de transformar residuos organicos en recursos aprovechables en periodos cortos.</p>
+    </header>
+
+    <section class="content">
+      <article class="card">
+        <h2>Descripcion general de la especie</h2>
+        <p>La propuesta identifica a la mosca soldado negra como una especie util para sistemas de biotransformacion. A diferencia de otras moscas asociadas a plagas domesticas, su manejo en criaderos controlados se enfoca en la etapa larvaria, que es la etapa de mayor interes tecnico.</p>
+        <p>El ciclo de vida considerado en el proyecto comprende huevo, larva, prepupa, pupa y adulto. En etapa adulta la funcion principal es la reproduccion, mientras que en etapa larvaria se concentra la conversion de residuos.</p>
+      </article>
+
+      <article class="card">
+        <h2>Problema ambiental vinculado a residuos</h2>
+        <p>El documento plantea que una gran proporcion de residuos generados en contextos urbanos y educativos es organica. Cuando estos residuos no reciben tratamiento adecuado se pierde materia aprovechable y se incrementan impactos ambientales asociados a su descomposicion.</p>
+        <p>Ante ese escenario, la mosca soldado negra se utiliza como alternativa de bioconversion para evitar que restos organicos terminen en un flujo de disposicion sin valorizacion.</p>
+      </article>
+
+      <article class="card">
+        <h2>Aplicacion en economia circular</h2>
+        <p>La logica central es convertir un residuo de bajo valor en recursos utiles. El material organico alimenta larvas, las larvas generan biomasa con potencial productivo y el proceso entrega fertilizante natural como subproducto.</p>
+        <p>Con este modelo, la gestion de residuos deja de ser solo disposicion final y pasa a ser un esquema de aprovechamiento continuo, con utilidad ambiental y operativa.</p>
+      </article>
+
+      <article class="card">
+        <h2>Papel de la mosca dentro de LARVELLUS</h2>
+        <p>Dentro del proyecto, la especie no se usa de forma aislada, sino como parte de un sistema tecnico de criadero. El valor real del modelo proviene de integrar biologia, control del proceso y diseno modular para operar en condiciones definidas de temperatura, humedad, ventilacion y carga organica.</p>
+        <p>Esta base biologica sustenta el resto del proyecto: diseno del prototipo, proceso de elaboracion, pruebas de campo, viabilidad y manuales de operacion.</p>
+      </article>
+    </section>
+
+    <div class="actions">
+      <a class="back" href="index.html">Volver al inicio</a>
+    </div>
+  </main>
+</body>
+</html>
