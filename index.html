@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LARVELLUS | Inicio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Manrope:wght@400;600;700&display=swap');
+
+    :root {
+      --bg-1: #0c1510;
+      --bg-2: #14241c;
+      --panel: #f6fbf5;
+      --line: #d2e4d4;
+      --ink: #143024;
+      --muted: #355543;
+      --accent: #2f7c4a;
+      --accent-2: #86b36b;
+      --gold: #d4b458;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Manrope', sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(900px 340px at 100% 0%, rgba(134, 179, 107, 0.26), transparent 70%),
+        radial-gradient(700px 260px at 0% 30%, rgba(47, 124, 74, 0.18), transparent 65%),
+        linear-gradient(160deg, var(--bg-1), var(--bg-2));
+      padding: 22px;
+    }
+
+    .frame {
+      max-width: 1180px;
+      margin: 0 auto;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 18px 42px rgba(8, 24, 16, 0.32);
+    }
+
+    .topline {
+      height: 8px;
+      background: linear-gradient(90deg, var(--gold), #dcbf66, #e1cd8d);
+    }
+
+    .hero {
+      padding: 28px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(130deg, #fafffa, #edf7ef);
+      animation: reveal 0.75s ease both;
+    }
+
+    .brand {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 1.9px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(2rem, 4.8vw, 3.6rem);
+      line-height: 1.08;
+      margin-bottom: 10px;
+      color: #0f2a1a;
+    }
+
+    .hero p {
+      max-width: 980px;
+      color: var(--muted);
+      line-height: 1.72;
+    }
+
+    .board {
+      padding: 24px 26px;
+      display: grid;
+      gap: 14px;
+      animation: reveal 0.9s ease both;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px;
+      display: grid;
+      gap: 8px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(17, 46, 31, 0.12);
+      border-color: #b8d5bf;
+    }
+
+    h2 {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(1.3rem, 2.6vw, 1.9rem);
+      color: #133424;
+      line-height: 1.2;
+    }
+
+    .card p {
+      line-height: 1.75;
+      color: #2d4d3a;
+    }
+
+    .facts {
+      display: grid;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .fact {
+      background: #f2f9f2;
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 10px 12px;
+      color: #2a4837;
+      line-height: 1.62;
+    }
+
+    .nav {
+      padding: 0 26px 26px;
+      display: grid;
+      gap: 12px;
+      animation: reveal 1.04s ease both;
+    }
+
+    .nav-title {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(1.3rem, 2.5vw, 1.9rem);
+      color: #133424;
+    }
+
+    .links {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .go {
+      text-decoration: none;
+      border: 1px solid #2f7c4a;
+      background: linear-gradient(100deg, #2f7c4a, #3e8e59);
+      color: #fff;
+      border-radius: 12px;
+      padding: 12px 14px;
+      text-align: center;
+      font-weight: 700;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .go:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.06);
+    }
+
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 980px) {
+      .links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 720px) {
+      body { padding: 12px; }
+      .hero, .board, .nav { padding-left: 14px; padding-right: 14px; }
+      .links { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="frame">
+    <div class="topline"></div>
+
+    <header class="hero">
+      <div class="brand">LARVELLUS | Bioconversion Organica</div>
+      <h1>Criadero de Mosca Soldado Negra para transformar residuos en valor</h1>
+      <p>Este proyecto implementa un prototipo funcional de bioconversion con larvas de <em>Hermetia illucens</em> para procesar residuos organicos, reducir emisiones potenciales y producir biomasa y fertilizante natural dentro de un esquema de economia circular aplicable en contexto educativo y comunitario.</p>
+    </header>
+
+    <section class="board">
+      <article class="card">
+        <h2>Resumen del proyecto</h2>
+        <p>LARVELLUS plantea una fabrica natural basada en larvas de mosca soldado negra. Las larvas consumen desperdicios de comida y los convierten en recursos utiles para produccion. Esta alternativa permite disminuir acumulacion de basura organica, reducir procesos de descomposicion descontrolada y aprovechar la materia organica que normalmente se pierde.</p>
+        <div class="facts">
+          <div class="fact"><strong>Salida productiva:</strong> biomasa larvaria con potencial de aprovechamiento.</div>
+          <div class="fact"><strong>Salida agricola:</strong> fertilizante natural derivado del proceso.</div>
+          <div class="fact"><strong>Valor ambiental:</strong> menor carga de residuos en disposicion final.</div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Objetivo principal y metas de operacion</h2>
+        <p>El objetivo principal es crear un prototipo de criadero controlado para limpiar residuos organicos y sacar provecho de ellos. El plan considera medir condiciones de temperatura y humedad, capacidad de consumo de larvas por lote y ahorro economico potencial al sustituir insumos convencionales por productos obtenidos del sistema.</p>
+        <div class="facts">
+          <div class="fact"><strong>Meta tecnica:</strong> definir condiciones operativas estables.</div>
+          <div class="fact"><strong>Meta de rendimiento:</strong> cuantificar transformacion de residuos.</div>
+          <div class="fact"><strong>Meta economica:</strong> evaluar ahorro y viabilidad de escalamiento.</div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Problema que atendemos</h2>
+        <p>La gestion de residuos organicos en hogares e instituciones genera un problema logístico y ambiental. Muchos desechos terminan en sistemas de disposicion donde se desaprovecha su valor y se incrementa la carga de contaminacion. LARVELLUS responde con un modelo intermedio, modular y transportable, diseñado para ser funcional en entornos educativos y con potencial de replicacion en otras escalas.</p>
+      </article>
+    </section>
+
+    <section class="nav">
+      <h2 class="nav-title">Estructura del contenido</h2>
+      <div class="links">
+        <a class="go" href="pagina-1.html">Mosca Soldado Negra</a>
+        <a class="go" href="pagina-2.html">Criadero y Proceso</a>
+        <a class="go" href="pagina-3.html">Empresa y Operacion</a>
+        <a class="go" href="modelo-negocio.html">Modelo de Negocio</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
